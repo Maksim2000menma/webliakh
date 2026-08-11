@@ -1,0 +1,18 @@
+User-agent: *
+Disallow:/*?author=*
+Disallow:/*&author=*
+Disallow:/*?tag=*
+Disallow:/*&tag=*
+Disallow:/*?domain=*
+Disallow:/*&domain=*
+Disallow:/*?per_page=*
+Disallow:/*&per_page=*
+Disallow:/*?sort_by=*
+Disallow:/*&sort_by=*
+Disallow:/*?sort_dir=*
+Disallow:/*&sort_dir=*
+Disallow:/*?page=*
+Disallow:/*&page=*
+Disallow: /admin/
+
+Sitemap: https://webliakh.com/sitemap.xml

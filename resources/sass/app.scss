@@ -1,0 +1,1026 @@
+// Fonts
+//@import url('https://fonts.googleapis.com/css?family=Nunito');
+// Variables
+//@import 'variables';
+// Bootstrap
+//@import '~bootstrap/scss/bootstrap';
+@import 'template/materialdesignicons.min';
+@import 'template/style';
+.href-atr {
+    text-decoration: none;
+    color: white;
+}
+
+.href-atr:hover {
+    color: white;
+    text-decoration: none;
+}
+
+.card-body .post-content img {
+    width: 100%;
+    object-fit: cover;
+    margin: 15px 0;
+}
+
+iframe{
+    margin: 15px 0;
+}
+
+.link-post {
+    text-decoration: none;
+    color: #3a3a3a;
+}
+
+.link-post:hover {
+    text-decoration: none;
+    color: #3a3a3a;
+}
+
+@media screen and (min-width: 600px) {
+    .page-item {
+        .page-link {
+            width: 50px;
+            height: 30px;
+            text-align: center;
+            padding: (5px !important);
+        }
+    }
+    iframe {
+        width: 100%;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .page-item {
+        .page-link {
+            width: 35px;
+            height: 30px;
+            text-align: center;
+            padding: (5px !important);
+        }
+    }
+    .link-post h2.font-weight-600 {
+        font-size: 12pt;
+    }
+    .row .grid-margin {
+        margin-bottom: 1rem;
+    }
+    .post-content .font-weight-600 {
+        font-size: (14pt !important);
+    }
+    .col-sm-12 .card .card-body {
+        padding: (0.75rem !important);
+    }
+    .card-body .post-content img {
+        width: 100%;
+        object-fit: cover;
+        height: auto;
+    }
+    .rotate-img img {
+        width: 100%;
+    }
+    iframe {
+        width: 100%;
+    }
+}
+
+@media screen and (max-width: 770px) {
+    .prediction {
+        width: 100%;
+        a {
+            text-decoration: none;
+            color: #3a3a3a;
+        }
+        .item,
+        .itemShow {
+            margin: auto;
+            width: 100%;
+            height: 250px;
+            padding: 5px;
+            margin: 12px 0;
+            display: inline-block;
+            background: #F5F5F5;
+            vertical-align: top;
+            border-radius: 6px;
+            .teams {
+                width: 100%;
+                .versus {
+                    width: 17%;
+                    display: inline-block;
+                    text-align: center;
+                    margin-top: 40px;
+                    span {
+                        font-size: 18pt;
+                        font-weight: 600;
+                    }
+                }
+                .first_team,
+                .second_team {
+                    width: 40%;
+                    text-align: center;
+                    display: inline-block;
+                    vertical-align: top;
+                    img {
+                        margin-top:10px;
+                        width: 80px;
+                        p {
+                            display: block;
+                        }
+                    }
+                }
+            }
+            .info {
+                margin-top: 5px;
+                text-align: center;
+                .title {
+                    text-align: center;
+                    font-weight: 600;
+                }
+                .coefficient {
+                    text-align: center;
+                    span {
+                        font-weight: 600;
+                    }
+                }
+            }
+        }
+    }
+}
+
+@media (min-width: 770px) and (max-width: 1000px) {
+    .prediction {
+        width: 100%;
+        a {
+            text-decoration: none;
+            color: #3a3a3a;
+        }
+        .item {
+            width: 45%;
+        }
+        .itemShow {
+            width: 45%;
+        }
+        .item,
+        .itemShow {
+            margin: auto;
+            height: 250px;
+            padding: 5px;
+            margin: 12px 10px;
+            display: inline-block;
+            background: #F5F5F5;
+            vertical-align: top;
+            border-radius: 6px;
+            .teams {
+                width: 100%;
+                .versus {
+                    width: 17%;
+                    display: inline-block;
+                    text-align: center;
+                    margin-top: 40px;
+                    span {
+                        font-size: 18pt;
+                        font-weight: 600;
+                    }
+                }
+                .first_team,
+                .second_team {
+                    width: 40%;
+                    text-align: center;
+                    display: inline-block;
+                    vertical-align: top;
+                    img {
+                        margin-top: 10px;
+                        width: 80px;
+                        p {
+                            display: block;
+                        }
+                    }
+                }
+            }
+            .info {
+                margin-top: 5px;
+                text-align: center;
+                .title {
+                    text-align: center;
+                    font-weight: 600;
+                }
+                .coefficient {
+                    text-align: center;
+                    span {
+                        font-weight: 600;
+                    }
+                }
+            }
+        }
+    }
+}
+
+@media screen and (min-width: 1000px) {
+    .prediction {
+        width: 100%;
+        a {
+            text-decoration: none;
+            color: #3a3a3a;
+        }
+        .item {
+            width: 30%;
+        }
+        .itemShow {
+            width: 45%;
+        }
+        .item,
+        .itemShow {
+            margin: auto;
+            height: 250px;
+            padding: 5px;
+            margin: 12px 10px;
+            display: inline-block;
+            background: #F5F5F5;
+            vertical-align: top;
+            border-radius: 6px;
+            .teams {
+                width: 100%;
+                .versus {
+                    width: 17%;
+                    display: inline-block;
+                    text-align: center;
+                    margin-top: 40px;
+                    span {
+                        font-size: 18pt;
+                        font-weight: 600;
+                    }
+                }
+                .first_team,
+                .second_team {
+                    width: 40%;
+                    text-align: center;
+                    display: inline-block;
+                    vertical-align: top;
+                    img {
+                        margin-top:10px;
+                        width: 80px;
+                        p {
+                            display: block;
+                        }
+                    }
+                }
+            }
+            .info {
+                margin-top: 5px;
+                text-align: center;
+                .title {
+                    text-align: center;
+                    font-weight: 600;
+                }
+                .coefficient {
+                    text-align: center;
+                    span {
+                        font-weight: 600;
+                    }
+                }
+            }
+        }
+    }
+}
+
+.showPage {
+    width: 100%;
+    .teams {
+        width: 100%;
+        .versus {
+            width: 17%;
+            display: inline-block;
+            text-align: center;
+            margin-top: 40px;
+            span {
+                font-size: 18pt;
+                font-weight: 600;
+            }
+        }
+        .first_team,
+        .second_team {
+            width: 40%;
+            text-align: center;
+            display: inline-block;
+            vertical-align: top;
+            img {
+                width: 100%;
+                max-width: 150px;
+                p {
+                    display: block;
+                }
+            }
+        }
+    }
+}
+
+.subtitleBlue {
+    color: #032a63;
+}
+
+.finishResult {
+    margin-top: 20px;
+    font-size: 16pt;
+}
+
+.line_prediction {
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 15px;
+    height: 3px;
+    width: 100px;
+    background: #032a63;
+}
+
+.buttonAll {
+    padding: 10px;
+    font-size: 13pt;
+}
+
+.title_xbanner {
+    text-decoration: none;
+    font-weight: 600;
+    color: #24a319;
+    line-height: normal;
+    font-size: 14pt;
+}
+
+.title_xbanner:hover {
+    color: #24a319;
+}
+
+@media screen and (max-width: 770px) {
+    .xbanner_desctop {
+        display: none;
+    }
+    .xbanner_mobile {
+        display: block;
+    }
+    .onlyMobileVisible {
+        display: block;
+    }
+    .onlyDesctopVisible {
+        display: none;
+    }
+}
+
+@media screen and (min-width: 770px) {
+    .xbanner_desctop {
+        display: block;
+    }
+    .xbanner_mobile {
+        display: none;
+    }
+    .onlyMobileVisible {
+        display: none;
+    }
+    .onlyDesctopVisible {
+        display: block;
+    }
+}
+
+.pagination {
+    padding-top: (50px !important);
+    padding-bottom: (50px !important);
+}
+
+.active {
+    .page-link {
+        color: (white !important);
+        font-weight: (600 !important);
+        background: (#032a63 !important);
+    }
+}
+
+.content-wrapper {
+    padding: (30px 0 !important);
+}
+
+.fromSite {
+    color: #bdbdbd;
+}
+
+.bgGreen {
+    background: #d9ffe8;
+    padding: 10px;
+    margin: 30px 0;
+}
+
+.bgYellow {
+    background: #faf8ed;
+    padding: 10px;
+    margin: 30px 0;
+    p {
+        font-size: 12pt;
+        line-height: 1.2;
+    }
+}
+
+.greenButton {
+    font-size: 14pt;
+    text-transform: uppercase;
+    text-decoration: none;
+    color: #3a3a3a;
+    display: block;
+    padding: 15px 0;
+    background: #41e081;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.greenButton:hover {
+    text-decoration: none;
+    color: #3a3a3a;
+}
+
+.subTitleStatic {
+    margin-top: 40px;
+}
+
+.imgWithSubtitle {
+    margin: 20px 0;
+    img {
+        width: 100%;
+    }
+    span {
+        margin-top: 5px;
+        text-align: center;
+        display: block;
+    }
+}
+
+.fs-17 {
+    font-size: 17px;
+}
+
+.content_article {
+    text-decoration: none;
+    color: #032a63;
+}
+
+.content_article:hover {
+    text-decoration: none;
+    color: #032a63;
+}
+
+.listLang{
+    text-align: right;
+
+    img{
+        height: 15px;
+        margin: 0 5px;
+    }
+}
+h4.our_choice{
+    text-align: center;
+    padding-top: 20px;
+    margin-bottom: 0px;
+}
+
+span.our_choice{
+    color: #a0a0a0;
+    font-size: 10pt;
+}
+
+.recomendBet{
+    padding: 10px 5px;
+    height: auto;
+
+    .itemBet {
+        margin: 10px 0;
+        display:inline-flex;
+        width: 100%;
+        justify-content: space-between;
+
+        img {
+            margin: auto 0;
+        }
+    }
+
+    .link_to_page{
+        vertical-align: middle;
+        display: inline-block;
+        float: right;
+
+        @media (min-width: 990px) and (max-width: 1200px) {
+            a{
+                font-size: 10pt;
+                text-transform: uppercase;
+                font-weight: 600;
+                padding: 5px;
+            }
+        }
+
+        @media screen and (max-width: 990px) {
+            a{
+                font-size: 12pt;
+                text-transform: uppercase;
+                font-weight: 600;
+                padding: 4px 10px;
+            }
+        }
+
+        @media screen and (min-width: 1200px) {
+            a{
+                font-size: 12pt;
+                text-transform: uppercase;
+                font-weight: 600;
+                padding: 4px 10px;
+            }
+        }
+
+        .more{
+            color: #032a63;
+            border: 2px solid #032a63;
+            display: inline-block;
+            text-decoration: none;
+        }
+
+        .to_site{
+            border: 2px solid #032a63;
+            background-color: #032a63;
+            display: inline-block;
+            text-decoration: none;
+            color: white;
+        }
+    }
+
+    img{
+        width: 120px;
+        display: inline-block;
+    }
+}
+
+@media screen and (min-width: 770px) {
+    .topnav{
+        display: none;
+    }
+    nav.mobile-hide{
+        display: block;
+    }
+
+    .visible-mobile{
+        display: none;
+    }
+    .hide-mobile{
+        display: block;
+    }
+
+    .promo-container{
+        margin-bottom:30px;
+        background-image: url('/images/bet-arena-promo.png');
+        background-repeat:no-repeat;
+        height:110px;
+        border:2px solid #f09f39;
+        border-radius:10px;
+    
+        .promo-row{
+            width:auto;
+            display:inline-block;
+            box-shadow: 0 0 15px 10px rgba(255, 255, 255, 1);
+            background: #fff;
+            margin: 20px 0 0 20px;
+            
+            p{
+                font-size: 14pt;
+                color:#1d2439;
+                font-weight:800;
+                display:inline-block;
+            }
+    
+            span{
+                color:#f09f39;
+            }
+        }
+      }
+      .present-containder{
+        z-index:1000;
+        right: 25%;
+        position:fixed;
+        width:50%;
+        bottom:0px;
+        background:#032a63;
+        color:#fff;
+        padding:10px 10px;
+    
+        .img-present{
+            width:20%;
+            display: inline-block;
+            text-align: center;
+    
+            img{
+                width:50px;
+                height:50px;
+            }
+        }
+        .content-present{
+            width:77%;
+            display: inline-block;
+            vertical-align: top;
+    
+            p{
+                margin:0px;
+                line-height: 1.5;
+            }
+        }
+    
+        .hide-link{
+            width:70%;
+            display: none;
+    
+            a{
+                color:white;
+                font-weight: 600;
+                font-size: 18px;
+            }
+        }
+    
+        .close:before, .close:after {
+            cursor: pointer;
+            position: absolute;
+            right: 15px;
+            bottom:25px;
+            content: ' ';
+            height: 23px;
+            width: 3px;
+            background-color: #fff;
+            }
+            .close:before {
+            transform: rotate(45deg);
+            }
+            .close:after {
+            transform: rotate(-45deg);
+            }
+      }
+}
+
+@media screen and (max-width: 770px) {
+    .topnav{
+        display: block;
+    }
+    nav.mobile-hide{
+        display: none;
+    }
+    .visible-mobile{
+        display: block;
+    }
+    .hide-mobile{
+        display: none;
+    }
+
+    .promo-container{
+        margin-bottom:30px;
+        background-image: url('/images/bet-arena-promo.png');
+        background-repeat:no-repeat;
+        height:110px;
+        border:2px solid #f09f39;
+        border-radius:10px;
+    
+        .promo-row{
+            width:auto;
+            display:inline-block;
+            box-shadow: 0 0 15px 10px rgba(255, 255, 255, 1);
+            background: #fff;
+            margin: 20px 0 0 20px;
+            
+            p{
+                font-size: 10pt;
+                color:#1d2439;
+                font-weight:800;
+                display:inline-block;
+            }
+    
+            span{
+                color:#f09f39;
+            }
+        }
+      }
+
+      .present-containder{
+        z-index:1000;
+        position:fixed;
+        width:100%;
+        bottom:0px;
+        background:#032a63;
+        color:#fff;
+        padding:10px 10px;
+    
+        .img-present{
+            width:20%;
+            display: inline-block;
+            text-align: center;
+    
+            img{
+                width:50px;
+                height:50px;
+            }
+        }
+        .content-present{
+            width:77%;
+            display: inline-block;
+            vertical-align: top;
+    
+            p{
+                margin:0px;
+                line-height: 1.5;
+            }
+        }
+    
+        .hide-link{
+            width:70%;
+            display: none;
+    
+            a{
+                color:white;
+                font-weight: 600;
+                font-size: 18px;
+            }
+        }
+    
+        .close:before, .close:after {
+            cursor: pointer;
+            position: absolute;
+            right: 15px;
+            bottom:25px;
+            content: ' ';
+            height: 23px;
+            width: 3px;
+            background-color: #fff;
+            }
+            .close:before {
+            transform: rotate(45deg);
+            }
+            .close:after {
+            transform: rotate(-45deg);
+            }
+      }
+}
+
+.topnav {
+    overflow: hidden;
+    background-color: #032a63;
+    position: relative;
+    padding: 10px 0;
+    z-index:200;
+
+    a.navbar-brand:hover{
+        background-color: #032a63;
+    }
+  }
+  
+  .topnav #mobileMenu {
+    display: none;
+    border-top:2px solid black;
+  }
+  
+  .topnav a {
+    //color: white;
+    padding: 14px 16px;
+    // text-decoration: none;
+    // font-size: 17px;
+    display: block;
+    margin-top:10px;
+
+    text-transform: uppercase;
+    font-size: 16px;
+    color: #fff;
+    font-weight: 600;
+    font-stretch: normal;
+    font-style: normal;
+    line-height: 1.31;
+    letter-spacing: normal;
+    //padding: 0 15px;
+    transition: all 0.5s ease-out;
+  }
+  
+  .topnav a.icon {
+    //background: black;
+    display: block;
+    position: absolute;
+    right: 0;
+    top: 0;
+  }
+  
+  .topnav a:hover {
+    //background-color: #ddd;
+    color: black;
+  }
+  
+  .actives {
+    background-color: #4CAF50;
+    color: white;
+  }
+
+  .slider {
+    position: relative;
+    overflow: hidden;
+    max-width: 1600px;
+    margin: 0 auto;
+    padding-left: 40px;
+    padding-right: 40px;
+    padding-bottom: 30px;
+  }
+
+  .slider__wrapper {
+    display: flex;
+    transition: transform 0.6s ease;
+  }
+  
+  .slider__item {
+    flex: 0 0 100%;
+    max-width: 100%;
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+
+  @media (min-width: 576px) {
+    .slider__item {
+      flex: 0 0 50%;
+      max-width: 50%;
+    }
+  }
+
+  @media (min-width: 992px) {
+    .slider__item {
+      flex: 0 0 33.333333%;
+      max-width: 33.333333%;
+    }
+  }
+
+  @media (min-width: 1200px) {
+    .slider__item {
+      flex: 0 0 25%;
+      max-width: 25%;
+    }
+  }
+
+  .slider__control {
+    position: absolute;
+    top: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 50px;
+    color: #fff;
+    text-align: center;
+    bottom: 0;
+    background: #fff;
+  }
+
+  .slider__control:hover,
+  .slider__control:focus {
+    color: #fff;
+    text-decoration: none;
+    outline: 0;
+  }
+
+  .slider__control_left {
+    left: 0;
+  }
+
+  .slider__control_right {
+    right: 0;
+  }
+
+  .slider__control::before {
+    content: '';
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    background: transparent no-repeat center center;
+    background-size: 100% 100%;
+  }
+
+  .slider__control_left::before {
+    background-image: url("data:image/svg+xml;charset=utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='%23424242' viewBox='0 0 8 8'%3E%3Cpath d='M5.25 0l-4 4 4 4 1.5-1.5-2.5-2.5 2.5-2.5-1.5-1.5z'/%3E%3C/svg%3E");
+  }
+
+  .slider__control_right::before {
+    background-image: url("data:image/svg+xml;charset=utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='%23424242' viewBox='0 0 8 8'%3E%3Cpath d='M2.75 0l-1.5 1.5 2.5 2.5-2.5 2.5 1.5 1.5 4-4-4-4z'/%3E%3C/svg%3E");
+  }
+
+  .slider__content_header {
+    position: relative;
+  }
+
+  .slider__content_img {
+    display: block;
+    height: auto;
+    max-width: 100%;
+  }
+  
+  .slider__content_section {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    background: #032a63;
+    color: #fff;
+    padding: 4px 8px;
+    width:100%;
+    opacity: 0.8;
+  }
+
+  .slider__content_title {
+    background: #f5f5f5;
+    color: #424242;
+    white-space: normal;
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 1.3;
+    padding: 10px 15px;
+    margin: 0;
+    height: 52px;
+  }
+
+  .slider__content_footer {
+    background: #f5f5f5;
+    display: flex;
+    padding: 20px 15px;
+    color: #616161;
+  }
+
+  .slider__content_avatar {
+    flex: 0 0 40px;
+    max-width: 40px;
+  }
+
+  .slider__content_photo {
+    display: block;
+    height: auto;
+    max-width: 100%;
+    border-radius: 50%;
+  }
+
+  .slider__content_author {
+    margin-left: 8px;
+    line-height: 40px;
+  }
+
+  .slider__content_icon {
+    height: 18px;
+    margin-top: 12px;
+    margin-left: auto;
+  }
+
+  .slider__content_views {
+    margin-left: 4px;
+    line-height: 40px;
+  }
+
+  .slider__indicators {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    z-index: 15;
+    display: flex;
+    justify-content: center;
+    padding-left: 0;
+    margin-right: 15%;
+    margin-left: 15%;
+    list-style: none;
+    margin-top: 0;
+    margin-bottom: 0;
+  }
+
+  .slider__indicators li {
+    box-sizing: content-box;
+    flex: 0 1 auto;
+    width: 30px;
+    height: 4px;
+    margin-right: 3px;
+    margin-left: 3px;
+    text-indent: -999px;
+    cursor: pointer;
+    background-color: #9e9e9e;
+    background-clip: padding-box;
+    border-top: 10px solid transparent;
+    border-bottom: 10px solid transparent;
+    opacity: .5;
+    transition: opacity .6s ease;
+  }
+
+  .slider__indicators li.active {
+    opacity: 1;
+  }
+
+  .white-text{
+      color:white;
+  }
+
+  .warning-vpn-text{
+    display: inline-block;
+  }
+
+  @media (max-width: 800px) {
+    .warning-vpn-text{
+        width:70%;
+    }
+  }
+
+  @media (min-width: 800px) {
+    .warning-vpn-text{
+        width:90%;
+        margin-top:15px;
+    }
+  }
